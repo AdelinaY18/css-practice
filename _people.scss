@@ -1,0 +1,26 @@
+.people{
+  display: grid;
+  grid-template-columns: repeat(2, 200px);
+  gap: 30px;
+  padding-left: 30px;
+  padding-right: 30px;
+  padding-top: 30px;
+  padding-bottom: 155px;
+  justify-content: center;
+
+   @media (min-width: 750px) {
+      padding-left: 160px;
+      padding-right: 160px;
+   }
+  @media (min-width: 1000px) {
+    grid-template-columns: repeat(4, 200px);
+    padding-left: 55px;
+    padding-right: 55px;
+    padding-bottom: 197px;
+  }
+
+  @media (min-width: 1500px) {
+    padding-left: 305px;
+    padding-right: 305px;
+  }
+}
